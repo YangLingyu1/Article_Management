@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/big_event
+    username: root
+    password: your_database_password
+aliyun:
+  oss:
+    access-key-id: your_aliyun_access_key_id
+    access-key-secret: your_aliyun_access_key_secret
